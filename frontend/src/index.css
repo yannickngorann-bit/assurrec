@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  /* Cacher tous les éléments sauf le contenu d'impression */
+  body * {
+    visibility: hidden;
+  }
+  
+  /* Afficher uniquement le contenu d'impression */
+  .print-only,
+  .print-only * {
+    visibility: visible;
+  }
+  
+  /* Positionner le contenu d'impression en haut de la page */
+  .print-only {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+  
+  /* Cacher les éléments non imprimables */
+  .no-print {
+    display: none !important;
+  }
+
+  /* Forcer un saut de page après chaque sélection (sauf la dernière) */
+  .page-break {
+    page-break-after: always;
+    break-after: page;
+  }
+  
+  /* Réinitialiser les marges pour utiliser toute la page */
+  @page {
+    margin: 0.5cm;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+  }
+}

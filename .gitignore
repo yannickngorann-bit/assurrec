@@ -1,0 +1,9 @@
+# Fichiers de test
+test_import_petit.csv
+test-api-simple.js
+test-generate.js
+test-relance.js
+
+# Fichiers temporaires Excel
+~$*.xlsx
+*.tmp

@@ -1,0 +1,3 @@
+// ...existing code...
+// Ce fichier a été renommé depuis FeuillePaiementsIndividuelsPage.jsx
+// Utilisez SuiviPaiementsIndividuelsPage comme composant principal.
